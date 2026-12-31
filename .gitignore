@@ -1,0 +1,5 @@
+weights/*.pth
+val/
+__pycache__/
+out/
+.DS_Store

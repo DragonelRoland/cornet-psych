@@ -1,0 +1,253 @@
+{
+ "doi_0.8": {
+  "it_shift": 0.0493,
+  "residual": 0.0008,
+  "pixel_rms": 0.113,
+  "perturbed_sees": [
+   [
+    "Samoyed",
+    0.812
+   ],
+   [
+    "Great Pyrenees",
+    0.057
+   ],
+   [
+    "West Highland white terrier",
+    0.027
+   ]
+  ],
+  "normal_on_new": [
+   [
+    "Samoyed",
+    0.808
+   ],
+   [
+    "Great Pyrenees",
+    0.057
+   ],
+   [
+    "West Highland white terrier",
+    0.028
+   ]
+  ]
+ },
+ "doi_0.6": {
+  "it_shift": 0.2694,
+  "residual": 0.0022,
+  "pixel_rms": 0.1184,
+  "perturbed_sees": [
+   [
+    "Samoyed",
+    0.384
+   ],
+   [
+    "llama",
+    0.135
+   ],
+   [
+    "kuvasz",
+    0.089
+   ]
+  ],
+  "normal_on_new": [
+   [
+    "Samoyed",
+    0.387
+   ],
+   [
+    "llama",
+    0.139
+   ],
+   [
+    "kuvasz",
+    0.086
+   ]
+  ]
+ },
+ "doi_0.4": {
+  "it_shift": 0.8044,
+  "residual": 0.0064,
+  "pixel_rms": 0.1356,
+  "perturbed_sees": [
+   [
+    "Siberian husky",
+    0.081
+   ],
+   [
+    "Eskimo dog",
+    0.075
+   ],
+   [
+    "Madagascar cat",
+    0.066
+   ]
+  ],
+  "normal_on_new": [
+   [
+    "Siberian husky",
+    0.076
+   ],
+   [
+    "Eskimo dog",
+    0.069
+   ],
+   [
+    "Madagascar cat",
+    0.063
+   ]
+  ]
+ },
+ "doi_0.2": {
+  "it_shift": 1.764,
+  "residual": 0.0159,
+  "pixel_rms": 0.1449,
+  "perturbed_sees": [
+   [
+    "syringe",
+    0.121
+   ],
+   [
+    "lacewing",
+    0.066
+   ],
+   [
+    "envelope",
+    0.062
+   ]
+  ],
+  "normal_on_new": [
+   [
+    "syringe",
+    0.126
+   ],
+   [
+    "lacewing",
+    0.069
+   ],
+   [
+    "envelope",
+    0.061
+   ]
+  ]
+ },
+ "recdown_0.4": {
+  "it_shift": 0.9536,
+  "residual": 0.0083,
+  "pixel_rms": 0.1213,
+  "perturbed_sees": [
+   [
+    "papillon",
+    0.342
+   ],
+   [
+    "Shetland sheepdog",
+    0.074
+   ],
+   [
+    "Pomeranian",
+    0.071
+   ]
+  ],
+  "normal_on_new": [
+   [
+    "papillon",
+    0.296
+   ],
+   [
+    "Pomeranian",
+    0.089
+   ],
+   [
+    "Shetland sheepdog",
+    0.068
+   ]
+  ]
+ },
+ "recdown_0.1": {
+  "it_shift": 3.2255,
+  "residual": 0.017,
+  "pixel_rms": 0.1255,
+  "perturbed_sees": [
+   [
+    "Blenheim spaniel",
+    0.045
+   ],
+   [
+    "Border collie",
+    0.039
+   ],
+   [
+    "papillon",
+    0.039
+   ]
+  ],
+  "normal_on_new": [
+   [
+    "Blenheim spaniel",
+    0.049
+   ],
+   [
+    "papillon",
+    0.04
+   ],
+   [
+    "Border collie",
+    0.04
+   ]
+  ]
+ },
+ "random_same_size": {
+  "it_shift": 0.3026,
+  "residual": 0.2709,
+  "pixel_rms": 0.1441,
+  "perturbed_sees": null,
+  "normal_on_new": [
+   [
+    "Samoyed",
+    0.796
+   ],
+   [
+    "Great Pyrenees",
+    0.047
+   ],
+   [
+    "West Highland white terrier",
+    0.033
+   ]
+  ]
+ },
+ "mirrored_dog": {
+  "it_shift": 1.2991,
+  "residual": 0.0063,
+  "pixel_rms": 0.1273,
+  "perturbed_sees": [
+   [
+    "Samoyed",
+    0.593
+   ],
+   [
+    "Pomeranian",
+    0.201
+   ],
+   [
+    "Arctic fox",
+    0.039
+   ]
+  ],
+  "normal_on_new": [
+   [
+    "Samoyed",
+    0.61
+   ],
+   [
+    "Pomeranian",
+    0.192
+   ],
+   [
+    "Arctic fox",
+    0.036
+   ]
+  ]
+ }
+}
